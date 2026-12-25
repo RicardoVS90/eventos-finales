@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Eventos finales</title>
+<meta name="description" content="Guía interactiva: 45 símbolos explicados, juegos y lecciones.">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_LA">
+<meta property="og:url" content="https://ricardovs90.github.io/eventos-finales/"><meta property="og:title" content="Eventos finales — Daniel y Apocalipsis"><meta property="og:description" content="Guía interactiva: 45 símbolos explicados, juegos y lecciones.">
+<meta property="og:image" content="https://ricardovs90.github.io/eventos-finales/portada-compartir.jpg"><meta property="og:image:secure_url" content="https://ricardovs90.github.io/eventos-finales/portada-compartir.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://ricardovs90.github.io/eventos-finales/portada-compartir.jpg">
+
+<meta name="theme-color" content="#7a2a14"><link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.json">
+<style>
+:root{--r:#a0371c;--r2:#5e1d10;--oro:#ffc94a;--papel:#fbf4ec;--t:#2b201c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--papel);color:var(--t);font:16px/1.55 Roboto,"Segoe UI",system-ui,sans-serif;padding-bottom:84px}
+header{position:sticky;top:0;z-index:5;background:linear-gradient(var(--r2),var(--r));color:#fff;padding:10px 12px;display:flex;gap:10px;align-items:center}
+header b{font-size:17px;flex:1}
+button{font:inherit;border:0;cursor:pointer;color:inherit;background:none}
+.back{font-size:24px;padding:0 8px}
+main{max-width:680px;margin:0 auto;padding:12px}
+nav{position:fixed;bottom:0;left:0;right:0;z-index:6;display:flex;background:#24120d;color:#c9b3aa;padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;text-align:center;text-decoration:none;color:inherit;font-size:11px;padding:7px 0 9px}
+nav a span{display:block;font-size:21px}nav a.on{color:var(--oro)}
+.card{display:block;width:100%;background:#fff;border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:0 2px 10px #0001;text-align:left;text-decoration:none;color:inherit}
+.hero{border-radius:18px;overflow:hidden;position:relative;margin-bottom:12px}
+.hero img{width:100%;display:block}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid a{background:#fff;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 2px 8px #0001}
+.grid svg,.fig svg{display:block;width:100%;height:auto}
+.grid div{padding:7px 9px;font-weight:700;font-size:13.5px;line-height:1.25}
+.fig{border-radius:14px;overflow:hidden;margin-bottom:12px}
+h2{font-size:20px;margin:6px 0 10px;color:var(--r2)}h3{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--r);margin:0 0 5px}
+p{margin:0 0 8px}
+.big{font-size:18px;font-weight:800;color:var(--r2)}
+.btn{display:block;width:100%;background:var(--r);color:#fff;font-weight:800;border-radius:12px;padding:13px;text-align:center;text-decoration:none;margin-bottom:10px}
+.btn.sec{background:#f1e2d8;color:var(--r2)}
+.ref{color:var(--r);font-weight:800;border-bottom:2px dotted var(--r);cursor:pointer}
+.chip{display:inline-block;background:#f1e2d8;color:var(--r2);border-radius:20px;padding:6px 12px;margin:0 6px 8px 0;font-size:13px;font-weight:700;text-decoration:none}
+.chip.on{background:var(--r);color:#fff}
+.det{display:block;width:100%;text-align:left;background:#f7ece4;border-radius:10px;padding:11px 12px;margin-bottom:7px;font-weight:700}
+.det i{display:none;font-style:normal;font-weight:400;margin-top:3px}
+.det.on{background:#fff2c9}.det.on i{display:block}
+.det:not(.on):after{content:"  👆 tocá";font-weight:400;font-size:12px;color:#a58}
+.note{font-size:12.5px;background:#eef1f7;border-radius:8px;padding:8px 10px;color:#44506a}
+.opt{display:block;width:100%;text-align:left;border:2px solid #e8d8ce;border-radius:12px;padding:11px 12px;margin-bottom:8px;background:#fff}
+.ok{background:#d9f3d6!important;border-color:#3c9a3c!important}.no{background:#fbdcd8!important;border-color:#c0392b!important}
+.part{cursor:pointer;fill:transparent}.part.sel{fill:#fff3;stroke:#fff;stroke-width:6}
+.ia{display:block;width:100%;height:auto}.grid .ia{aspect-ratio:4/3;object-fit:cover}.grid .ia-estatua{object-position:top}.fig .ia-estatua{max-width:300px;margin:auto}
+.stat{max-width:300px;margin:0 auto 10px}.stat svg{width:100%;display:block}
+textarea{width:100%;border:1px solid #d9c6bb;border-radius:10px;padding:9px;font:inherit;min-height:76px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pair button{min-height:62px;border:2px solid #e8d8ce;border-radius:12px;background:#fff;font-size:13.5px;padding:6px}
+.pair .sel{border-color:var(--r);background:#fff2c9}
+.pg{position:relative;margin-bottom:8px}.pg img{width:100%;display:block;border-radius:6px}
+.hs{position:absolute;background:#ffc40044;border-bottom:2px solid #d67800;cursor:pointer}
+#sh{position:fixed;left:0;right:0;bottom:0;max-height:75vh;overflow:auto;background:#fffdf9;border-radius:20px 20px 0 0;box-shadow:0 -8px 40px #0007;padding:16px;z-index:20;display:none;max-width:700px;margin:auto}
+#sh.on{display:block}
+.vv{font-family:Georgia,serif;font-size:17px}.vv sup{color:var(--r);font-weight:800;margin-right:4px}
+.tag{font-size:11px;font-weight:800;background:#ece7df;border-radius:10px;padding:2px 7px;margin-left:4px;font-family:sans-serif}
+.prog{height:7px;border-radius:7px;background:#eadbd1;overflow:hidden;margin:6px 0}.prog i{display:block;height:100%;background:var(--r)}
+footer{font-size:12px;color:#8a7a72;text-align:center;padding:20px 10px}
+</style></head><body>
+<header><button class="back" id="bk" aria-label="Volver">‹</button><b id="ht">Eventos finales</b></header>
+<main id="m"></main>
+<div id="sh"></div>
+<nav id="nv"><a href="#"><span>🏠</span>Inicio</a><a href="#simbolos"><span>🦁</span>Símbolos</a><a href="#juegos"><span>🎯</span>Juegos</a><a href="#lecciones"><span>📚</span>Lecciones</a><a href="#revista/1"><span>📖</span>Revista</a></nav>
+<script src="pages.js"></script><script src="biblia.js"></script><script src="art.js"></script><script src="data.js"></script>
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],m=$('#m');
+const store={get(k,d){try{const v=localStorage.getItem('ef_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('ef_'+k,JSON.stringify(v))}catch(e){}}};
+const sim=id=>SIM.find(s=>s[0]===id),IMGS=new Set(['abismo', 'anciano', 'angeles', 'anticristo', 'armagedon', 'babilonia', 'bestiamar', 'bestiatierra', 'casco', 'cinturon', 'ciudad', 'coraza', 'cuerno', 'dragon', 'escudo', 'espada', 'estatua', 'fuego', 'jinete', 'leon', 'leopardo', 'ley', 'libros', 'marca', 'miguel', 'mujer', 'nubes', 'oso', 'p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'piedra', 'rio', 'salir', 'sandalias', 'sello', 'sellosexto', 'terrible', 'tiempo', 'tierra', 'tronos']),art=id=>IMGS.has(id)?`<img class="ia ia-${id}" src="img/${id}.jpg" alt="">`:ART[id]();
+const ZONAS={oro:'345,28 488,28 492,235 462,322 372,322 340,235',plata:'250,330 345,282 488,282 585,330 615,560 635,730 555,730 520,500 488,350 345,350 312,500 278,730 195,730 215,560',bronce:'345,350 488,350 495,520 530,760 305,760 338,520',hierro:'315,765 520,765 505,1075 335,1075',barro:'290,1080 545,1080 545,1188 290,1188',piedra:'525,950 685,950 685,1085 525,1085'};
+const estatua=()=>`<svg viewBox="0 0 832 1248"><image href="img/estatua.jpg" width="832" height="1248"/>${Object.entries(ZONAS).map(([k,v])=>`<polygon class="part" data-part="${k}" points="${v}"/>`).join('')}</svg>`;
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const B=PAGES.books,norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+/* ---- versículos ---- */
+function keys(str){const out=[];let book=null;
+ for(let part of str.split(';')){part=part.trim();let mm=part.match(/^(\d? ?[^\d]+?)\s+(\d.*)$/);if(mm){book=B.indexOf(mm[1]==='Salmo'?'Salmos':mm[1]);part=mm[2]}
+  let [c,vs]=part.split(':');if(book<0||book===null)continue;
+  if(!vs){for(let v=1;T09[`${book}.${c}.${v}`];v++)out.push(`${book}.${c}.${v}`);continue}
+  for(const g of vs.split(',')){const [a,z]=g.split('-').map(Number);for(let v=a;v<=(z||a);v++)out.push(`${book}.${c}.${v}`)}}
+ return out}
+const V60=window.V60||{};
+function showKeys(label,k){let h=`<button class="btn sec" onclick="closeSh()">Cerrar ✕</button><h2>${label}</h2>`,old=0;
+ for(const x of k){const [,c,v]=x.split('.'),n=!V60[x];if(n)old++;h+=`<p class="vv"><sup>${c}:${v}</sup>${V60[x]||T09[x]||''}${n?'<span class="tag">RV1909</span>':''}</p>`}
+ h+=`<p class="note">${old<k.length?'Sin marca: Reina-Valera 1960® © Sociedades Bíblicas en América Latina; renovado 1988 Sociedades Bíblicas Unidas. ':''}${old?'Marcado RV1909: Reina-Valera 1909 (dominio público).':''}</p>
+ <a class="btn" target="_blank" href="https://www.biblegateway.com/passage/?version=RVR1960&search=${encodeURIComponent(label)}">Leer en RVR1960 (con internet) ↗</a>`;
+ const s=$('#sh');s.innerHTML=h;s.classList.add('on');s.scrollTop=0}
+const closeSh=()=>$('#sh').classList.remove('on');
+const refLinks=str=>`<span class="ref" data-ref="${str}">${str}</span>`;
+document.addEventListener('click',e=>{const t=e.target.closest('[data-ref]');if(t)showKeys(t.dataset.ref,keys(t.dataset.ref));
+ const h=e.target.closest('.hs');if(h){const r=PAGES.refs[h.dataset.r];showKeys(r.l,r.k)}});
+/* ---- vistas ---- */
+const V={};
+V['']=()=>{const seen=store.get('seen',{}),n=Object.keys(seen).length;
+ m.innerHTML=`<a class="hero card" style="padding:0" href="#revista/1"><img src="pages/p-01.jpg" alt="Portada Eventos finales" style="max-height:52vh;object-fit:cover;object-position:top"></a>
+ <div class="card"><h3>Tu avance</h3><div>Conociste ${n} de ${SIM.length} símbolos</div><div class="prog"><i style="width:${n/SIM.length*100}%"></i></div></div>
+ <a class="btn" href="#s/estatua">Empezar por la estatua de Daniel 2</a><a class="btn sec" href="#simbolos">Ver todos los símbolos</a><a class="btn sec" href="#juegos">Jugar y practicar</a>
+ <footer>Basado en la guía «Eventos finales», Escuela Bíblica · Red Nuevo Tiempo. Autor: Felippe Amorim.<br>Rickelisoft · Lambaré, Paraguay · rickelisoft@gmail.com</footer>`};
+V.simbolos=(f)=>{f=+f||0;const seen=store.get('seen',{});
+ m.innerHTML=`<h2>Los símbolos</h2><a class="chip ${f?'':'on'}" href="#simbolos">Todos</a>${LEC.map((l,i)=>`<a class="chip ${f===i+1?'on':''}" href="#simbolos/${i+1}">Lección ${i+1}</a>`).join('')}
+ <div class="grid">${SIM.filter(s=>!f||s[1]===f).map(s=>`<a href="#s/${s[0]}">${art(s[0])}<div>${seen[s[0]]?'✅ ':''}${s[2]}</div></a>`).join('')}</div>`};
+V.s=(id)=>{const s=sim(id);if(!s)return V.simbolos();const [,les,nom,ref,ve,sig,exp,det,com]=s,i=SIM.indexOf(s);
+ const seen=store.get('seen',{});seen[id]=1;store.set('seen',seen);
+ m.innerHTML=`<h2>${nom}</h2>${id==='estatua'?`<div class="stat">${estatua()}</div><p style="text-align:center">👆 Tocá cada parte de la estatua</p>`:`<div class="fig">${art(id)}</div>`}
+ <div class="card"><h3>Dónde está</h3>${refLinks(ref)}</div>
+ <div class="card"><h3>👀 Qué se ve</h3><p>${ve}</p><h3>💡 Qué significa</h3><p class="big">${sig}</p></div>
+ <div class="card"><h3>Explicación</h3><p>${exp}</p></div>
+ <div class="card"><h3>🔍 Detalle por detalle</h3><p style="font-size:13px">Pensá primero qué significa y después tocá.</p>${det.map((d,j)=>`<button class="det" data-j="${j}">${d[0]}<i>➜ ${d[1]}</i></button>`).join('')}</div>
+ ${com?`<p class="note">ℹ️ ${com}</p>`:''}
+ <a class="btn" href="#s/${SIM[(i+1)%SIM.length][0]}">Siguiente: ${SIM[(i+1)%SIM.length][2]} ›</a><a class="btn sec" href="#lec/${les}">Ir a la lección ${les}</a>`;
+ $$('.det').forEach(b=>b.onclick=()=>b.classList.toggle('on'));
+ const map={oro:0,plata:1,bronce:2,hierro:3,barro:4,piedra:5};
+ $$('.part').forEach(p=>p.onclick=()=>{$$('.part').forEach(x=>x.classList.remove('sel'));p.classList.add('sel');$$('.det').forEach(x=>x.classList.remove('on'));const b=$$('.det')[map[p.dataset.part]];b.classList.add('on');b.scrollIntoView({block:'center',behavior:'smooth'})})};
+V.lecciones=()=>{m.innerHTML='<h2>Lecciones</h2>'+LEC.map((l,i)=>`<a class="card" href="#lec/${i+1}"><h3>Lección ${i+1}</h3><div class="big">${l[0]}</div></a>`).join('')};
+V.lec=(n)=>{const l=LEC[n-1];if(!l)return V.lecciones();const notes=store.get('notes',{}),dec=store.get('dec',{});
+ m.innerHTML=`<h2>${n}. ${l[0]}</h2><a class="btn" href="#revista/${l[1]}">📖 Leer en la revista</a>
+ <div class="card"><h3>Símbolos de esta lección</h3>${SIM.filter(s=>s[1]==n).map(s=>`<a class="chip" href="#s/${s[0]}">${s[2]}</a>`).join('')}</div>
+ <h2>Preguntas de estudio</h2><p>Escribí con tus palabras y después compará con la revista. Se guarda en tu teléfono.</p>
+ ${l[3].map((q,j)=>`<div class="card"><p><b>${j+1}.</b> ${q[1].replace(/((?:\d )?[A-ZÉ][a-záéíóú]+ \d+:[\d, ;:-]*\d)/g,'<span class="ref" data-ref="$1">$1</span>')}</p><textarea data-k="${n}.${j}" placeholder="Mi respuesta">${(notes[n+'.'+j]||'').replace(/</g,'&lt;')}</textarea><a class="chip" href="#revista/${q[0]}">Ver la explicación (pág. ${q[0]})</a></div>`).join('')}
+ <div class="card"><h3>✔ Mi decisión</h3><p><a class="chip" href="#revista/${l[2]}">Leer la decisión (pág. ${l[2]})</a></p><button class="opt ${dec[n]?'ok':''}" id="dec">${dec[n]?'✅ Tomé esta decisión':'Quiero tomar esta decisión'}</button></div>
+ <a class="btn" href="#cues/${n}">Responder el cuestionario de la lección</a>`;
+ $$('textarea').forEach(t=>t.oninput=()=>{notes[t.dataset.k]=t.value;store.set('notes',notes)});
+ $('#dec').onclick=()=>{dec[n]=!dec[n];store.set('dec',dec);V.lec(n)}};
+V.revista=(p)=>{p=Math.min(68,Math.max(1,+p||1));
+ let ini=LEC.map((l,i)=>`<a class="chip" href="#revista/${l[1]}">L${i+1}</a>`).join('')+'<a class="chip" href="#revista/58">Certificado</a>';
+ m.innerHTML=ini+`<div class="pg"><img src="pages/p-${String(p).padStart(2,'0')}.jpg" alt="Página ${p}">${PAGES.pages[p-1].map(h=>`<div class="hs" data-r="${h[0]}" style="left:${h[1]}%;top:${h[2]}%;width:${h[3]}%;height:${h[4]}%"></div>`).join('')}</div>
+ <p style="text-align:center">Página ${p} de 68 · tocá las citas resaltadas · pellizcá para agrandar</p>
+ <div class="pair"><button id="pa">‹ Anterior</button><button id="pz">Siguiente ›</button></div>`;
+ const go=q=>{if(q>=1&&q<=68){history.replaceState(null,'','#revista/'+q);V.revista(q);scrollTo(0,0)}};
+ $('#pa').onclick=()=>go(p-1);$('#pz').onclick=()=>go(p+1)};
+V.juegos=()=>{const r=store.get('rec',{});const J=[['adivina','🖼️ ¿Qué símbolo es?','Mirá el dibujo y elegí el significado'],['parejas','🔗 Uní las parejas','Símbolo con significado'],['estatua','🗿 Armá la historia','Tocá la parte de la estatua que te piden'],['orden/imperios','🔢 Ordená los imperios','Del primero al último'],['orden/plagas','⚱️ Ordená las 7 plagas','De la primera a la séptima'],['orden/final','⏳ Línea del tiempo final','¿Qué pasa primero?'],['armadura','🛡️ Vestí la armadura','Cada pieza con su virtud'],['vf','✅ Verdadero o falso','Rápido y sencillo'],['cues','📝 Cuestionario del certificado','32 preguntas']];
+ m.innerHTML='<h2>Juegos y ejercicios</h2>'+J.map(j=>`<a class="card" href="#${j[0]}"><div class="big">${j[1]}</div><div>${j[2]}</div>${r[j[0]]?`<div class="chip">Mejor: ${r[j[0]]}</div>`:''}</a>`).join('')};
+function end(key,ok,tot){const r=store.get('rec',{});if(!r[key]||ok>parseInt(r[key]))r[key]=ok+'/'+tot;store.set('rec',r);
+ m.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:60px">${ok===tot?'🏆':ok>tot*.6?'👏':'💪'}</div><h2>${ok} de ${tot}</h2><p>${ok===tot?'¡Perfecto!':'Repasá los símbolos y probá otra vez.'}</p></div><button class="btn" id="again">Jugar otra vez</button><a class="btn sec" href="#juegos">Otros juegos</a>`;
+ $('#again').onclick=route}
+/* preguntas de opción múltiple */
+function quiz(key,qs){let i=0,ok=0;const show=()=>{if(i>=qs.length)return end(key,ok,qs.length);const q=qs[i];
+ m.innerHTML=`<p>${i+1} de ${qs.length}</p><div class="prog"><i style="width:${i/qs.length*100}%"></i></div>${q.art?`<div class="fig">${q.art}</div>`:''}<h2>${q.q}</h2>${q.o.map((o,j)=>`<button class="opt" data-j="${j}">${o}</button>`).join('')}<div id="fb"></div>`;
+ scrollTo(0,0);$$('.opt').forEach(b=>b.onclick=()=>{if($('#fb').innerHTML)return;const good=+b.dataset.j===q.c;if(good)ok++;b.classList.add(good?'ok':'no');$$('.opt')[q.c].classList.add('ok');
+  $('#fb').innerHTML=`<div class="card"><b>${good?'¡Muy bien!':'Casi.'}</b> ${q.why||''}</div><button class="btn" id="nx">Continuar ›</button>`;$('#nx').onclick=()=>{i++;show()}})};show()}
+V.adivina=()=>quiz('adivina',shuffle(SIM.filter(s=>s[0]!=='estatua')).slice(0,10).map(s=>{const o=shuffle([s,...shuffle(SIM.filter(x=>x!==s&&x[5]!==s[5])).slice(0,2)]);return{art:art(s[0]),q:`${s[2]}: ¿qué significa?`,o:o.map(x=>x[5]),c:o.indexOf(s),why:s[6]}}));
+V.vf=()=>quiz('vf',shuffle(VF).map(v=>({q:v[0],o:['Verdadero','Falso'],c:v[1]?0:1,why:v[2]})));
+V.cues=(n)=>{if(n)return quiz('cues',CUES.filter(q=>q[0]==n).map(toQ));
+ m.innerHTML=`<h2>Cuestionario del certificado</h2><p>Practicá por lección o completá todo y enviá tus respuestas.</p>${LEC.map((l,i)=>`<a class="chip" href="#cues/${i+1}">Practicar L${i+1}</a>`).join('')}<a class="btn" href="#cert">Responder para el certificado</a>`};
+const toQ=q=>({q:q[2],o:q[3],c:q[4],why:'Repasalo en la lección '+q[0]+'.'});
+const PAIS=[['Paraguay','595972412657'],['Argentina','5491150025454'],['Bolivia','59167407702'],['Chile','56964808088'],['Ecuador','593988145172'],['Perú','51989013278'],['Uruguay','59895729588'],['Brasil y otros países','5512981001460']];
+V.cert=()=>{const a=store.get('cert',{});
+ m.innerHTML=`<h2>Para tu certificado</h2><p>Elegí tus respuestas (no se corrigen aquí) y enviálas por WhatsApp a la Escuela Bíblica.</p>${CUES.map((q,i)=>`<div class="card"><h3>Lección ${q[0]} · pregunta ${q[1]}</h3><p><b>${q[2]}</b></p>${q[3].map((o,j)=>`<button class="opt ${a[i]===j?'sel':''}" style="${a[i]===j?'background:#fff2c9':''}" data-i="${i}" data-j="${j}">${'ABCD'[j]}) ${o}</button>`).join('')}</div>`).join('')}
+ <div class="card"><h3>Enviar a</h3>${PAIS.map(p=>`<button class="chip" data-w="${p[1]}">${p[0]}</button>`).join('')}<p id="falta"></p></div>`;
+ $$('.opt').forEach(b=>b.onclick=()=>{a[b.dataset.i]=+b.dataset.j;store.set('cert',a);$$(`.opt[data-i="${b.dataset.i}"]`).forEach(x=>x.style.background='');b.style.background='#fff2c9'});
+ $$('[data-w]').forEach(b=>b.onclick=()=>{const f=CUES.length-Object.keys(a).length;if(f){$('#falta').textContent=`Te faltan ${f} preguntas.`;return}
+  window.open(`https://wa.me/${b.dataset.w}?text=`+encodeURIComponent('Cuestionario Eventos Finales\n'+CUES.map((q,i)=>`L${q[0]}-${q[1]}: ${'ABCD'[a[i]]}`).join('\n')),'_blank')})};
+V.parejas=()=>{const set=shuffle(SIM.filter(s=>s[5].length<75&&s[0]!=='cuerno2')).slice(0,6),L=shuffle(set),R=shuffle(set);let sel=null,done=0,err=0;
+ m.innerHTML=`<h2>Uní las parejas</h2><p>Tocá un símbolo y luego su significado.</p><div class="pair">${L.map((s,i)=>`<button data-l="${s[0]}">${s[2]}</button><button data-r="${R[i][0]}">${R[i][5]}</button>`).join('')}</div>`;
+ $$('[data-l]').forEach(b=>b.onclick=()=>{$$('.pair button').forEach(x=>x.classList.remove('sel'));sel=b;b.classList.add('sel')});
+ $$('[data-r]').forEach(b=>b.onclick=()=>{if(!sel)return;if(sim(sel.dataset.l)[5]===sim(b.dataset.r)[5]){[sel,b].forEach(x=>{x.classList.add('ok');x.disabled=true});done++;sel=null;if(done===6)setTimeout(()=>end('parejas',Math.max(0,6-err),6),600)}else{err++;b.classList.add('no');setTimeout(()=>b.classList.remove('no'),500)}})};
+V.estatua=()=>{const Q=shuffle([['Babilonia','oro'],['Medo-Persia','plata'],['Grecia','bronce'],['Roma','hierro'],['Europa dividida','barro'],['El reino de Dios','piedra']]);let i=0,ok=0,first=true;
+ m.innerHTML=`<h2 id="pq"></h2><div class="stat">${estatua()}</div>`;const ask=()=>$('#pq').textContent='Tocá: '+Q[i][0];ask();
+ $$('.part').forEach(p=>p.onclick=()=>{if(i>=Q.length)return;if(p.dataset.part===Q[i][1]){if(first)ok++;first=true;p.classList.add('sel');i++;if(i<Q.length)ask();else setTimeout(()=>end('estatua',ok,6),700)}else{first=false;$('#pq').textContent='Probá otra parte: '+Q[i][0]}})};
+const ORD={imperios:['Ordená los imperios',['Babilonia','Medo-Persia','Grecia','Roma','Europa dividida','Reino eterno de Dios']],plagas:['Ordená las siete plagas',['Úlceras','El mar en sangre','Ríos en sangre','El sol quema','Tinieblas en el trono de la bestia','Se seca el Éufrates','«¡Hecho está!»']],final:['Línea del tiempo final',['Señales y predicación del evangelio','Crisis de la marca y el sello','Se cierra el tiempo de gracia','Las siete últimas plagas','Segunda venida de Cristo','El milenio en el cielo','Juicio final y lago de fuego','Tierra nueva']]};
+V.orden=(k)=>{const [t,list]=ORD[k];let i=0,err=0;m.innerHTML=`<h2>${t}</h2><p>Tocá en orden, desde lo primero.</p><div id="done"></div><div id="pool">${shuffle(list).map(x=>`<button class="opt">${x}</button>`).join('')}</div>`;
+ $$('#pool .opt').forEach(b=>b.onclick=()=>{if(b.textContent===list[i]){b.classList.add('ok');b.textContent=(i+1)+'. '+b.textContent;$('#done').appendChild(b);b.onclick=null;i++;if(i===list.length)setTimeout(()=>end('orden/'+k,Math.max(0,list.length-err),list.length),900)}else{err++;b.classList.add('no');setTimeout(()=>b.classList.remove('no'),500)}})};
+V.armadura=()=>{const P=[['cinturon','Verdad'],['coraza','Justicia'],['sandalias','Paz'],['escudo','Fe'],['casco','Salvación'],['espada','Palabra de Dios']];
+ quiz('armadura',shuffle(P).map(p=>{const o=shuffle(P);return{art:art(p[0]),q:'¿Qué representa esta pieza?',o:o.map(x=>x[1]),c:o.findIndex(x=>x[0]===p[0]),why:sim(p[0])[6]}}))};
+function route(){closeSh();const [a,...b]=location.hash.slice(1).split('/');(V[a]||V[''])(b.join('/'));scrollTo(0,0);
+ $('#bk').style.visibility=a?'visible':'hidden';
+ $$('#nv a').forEach(x=>x.classList.toggle('on',x.getAttribute('href').split('/')[0]===('#'+(a==='s'?'simbolos':a==='lec'?'lecciones':a)).replace(/^#$/,'#')))}
+$('#bk').onclick=()=>{if($('#sh').classList.contains('on'))closeSh();else if(history.length>1)history.back();else location.hash=''};
+addEventListener('hashchange',route);route();
+</script></body></html>
